@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Victor Queñano | Computer Engineering Portfolio</title>
+<meta name="description" content="Portfolio of John Victor Queñano, BS Computer Engineering student at Holy Cross of Davao College, with hardware and networking experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1b2a41; --paper:#fafaf7; --mist:#dce6f0; --slate:#4f5d6b; --signal:#f2c14e; }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { background:var(--paper); color:var(--ink); font-family:"Literata",Georgia,serif; line-height:1.65; font-size:1.05rem; }
+  h1,h2,h3,.nav a,.btn,dt { font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif; }
+  a { color:inherit; }
+  :focus-visible { outline:3px solid var(--signal); outline-offset:3px; }
+  .nav { display:flex; gap:1.5rem; flex-wrap:wrap; padding:1.25rem 6vw; max-width:1100px; margin:0 auto; }
+  .nav a { text-decoration:none; font-weight:500; }
+  .nav a:hover { text-decoration:underline; text-decoration-color:var(--signal); text-decoration-thickness:3px; }
+  main { max-width:1100px; margin:0 auto; padding:0 6vw 4rem; }
+  .hero { display:grid; gap:2.5rem; grid-template-columns:1.1fr 1fr; align-items:center; padding:2rem 0 4rem; }
+  .hero h1 { font-size:clamp(2.4rem,7vw,4.6rem); line-height:1; font-weight:800; letter-spacing:-0.02em; }
+  .lead { margin-top:1.25rem; max-width:34em; color:var(--slate); }
+  .actions { display:flex; gap:.75rem; flex-wrap:wrap; margin-top:1.75rem; }
+  .btn { display:inline-block; padding:.7rem 1.2rem; border-radius:999px; background:var(--ink); color:var(--paper); text-decoration:none; font-weight:700; border:2px solid var(--ink); }
+  .btn.alt { background:transparent; color:var(--ink); }
+  .btn:hover { background:var(--signal); color:var(--ink); }
+  .idcard { background:var(--ink); color:var(--paper); border-radius:22px; padding:2rem; transform:rotate(-2deg); box-shadow:10px 10px 0 var(--signal); }
+  .photo { width:96px; height:96px; border-radius:50%; background:var(--mist) url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAUFBQUFBQUGBgUICAcICAsKCQkKCxEMDQwNDBEaEBMQEBMQGhcbFhUWGxcpIBwcICkvJyUnLzkzMzlHREddXX0BBQUFBQUFBQYGBQgIBwgICwoJCQoLEQwNDA0MERoQExAQExAaFxsWFRYbFykgHBwgKS8nJScvOTMzOUdER11dff/CABEIAMMAyAMBIgACEQEDEQH/xAAyAAEAAgMBAQAAAAAAAAAAAAAAAQUDBAYCBwEBAQEBAQEAAAAAAAAAAAAAAAECAwQF/9oADAMBAAIQAxAAAALsgESAAAAAAAAAAAIkQAAAc4dBUfPdY+l+vmQ+xz8k6s7FXWImBKBKJAESIAIBBX/L7ikD1v51XL3LNc6sq656H6D8d+mazbz59AAkAAgEJgRMHzOpva3O9u50Lbz+zfw7fnrwoOf6znefer7bjO39Ph6mYlJAmBIAIABETjORrMmxx9dXi9416PJqznVJ6xRrOH6Dx1jc9yx5evlAAkCJEAAjDmg+fWLX4e60xe8VzHnR8OlpOLPMVWlsZp07bY8+vR84ACQAQABEkwUPSV2enP6k7nL1VC3nW67c9aWc5es1rbr5kmuQAEgRIgAACss+cmuX2Gtx9tl60ouffjR2LfpHvx76+GQACQACACCcOSps3+csd7OuY1d6ePr0vexFV+GxuUtste7+SzQiQJgSACIgCSPGQnFdjz+Wt+h67BjpyfrYvc9dK4aXThT9DyXY3MPSXzMwepx5AACAIkRIeOO7Mmnp3FHWW3pLyXHyfX4LNO0hEhQPL15PYB5EwJRIRIIJor3n0y3dbZBBZQJQJQJgPSBINKAkEgmSGIT3kKBQAAEhnB//xAAC/9oADAMBAAIAAwAAACHzjDTzzzzzzzzzgzzzCV3ngBDTzzgBTzrXUigBTzzyATRew+T4ADyjyhGayQKdABDzjyxldpYK6kADyjzz14uOpqABDyjzzwBZe54ABDyjzSnf2F4IQBTygw6GEWJ1KLprzgRzRP0a2UADLyjDjjTFPxAwxzCDxxx54ByAABwD/8QALBAAAgEDAwMEAQQDAQAAAAAAAQIDAAQRBRITICEwBhAUMSMiNDVAJCUzQf/aAAgBAQABBwL+0f7J8LyIgzJr+mRttHqDSzUeu6bI4QMD3z0ZonNZ6T4NZ1oWQ4p7q4uW3e8F3c2zA6TrQlupjY6hDfB/EevUb6KxgZ5HaV2fq0C/hs5ZE+/CevX5GfU5hSqWOF06dqh0cmn0uEVLY7QSRigcd9GvPmWSN4D164CNUuqHerSML3ipACoqUAZqcfpNSr7elf8AjdeE9fqJdupOYICcMjwKdsAgJoJimjzVxClXAjyQy4r0sv8AiTt5/U8GTazceUwYrZexhgBzY3B2hbyZtpHx97FuC3emT/zQYuPTYfPK+yN2vL+e9iwqnFTWM5djFZSFiIo9hSpF3lhNZyK21Le4R1qRNrAwa7PDFCkTiREfyzrvikW4U7AIu+2tgIp41RSYU/VVwjbxQQSKDxirkfdQKHjAtk44Yl815bNHNMLd2wAr9qnIkQr8NlO9raTIkt8xpgntV1J3NaVbGW5joeeWCOStStkiMZU5GJ2uc1EJ5N1SfIhxVvJcOadtoxp9mL64erazitv6OpIHgoSEHCdxTWsMlJaQR95Nq08hatKtPjQZ6wfYnv4NV/ZyUZWpLlloXRr5dSz5qG4/KioMKviPg1q72NFb8O5a2YOBG9GNwKJLPiDEU0LIdyg+eedLeJ5YpuXdWvQn5FnPGuRU0RzlNwpskUIu9NbvLPDGzrDHlHV1VvJms1rYY6bcVp04eQm7t1uoGjUMhKuMik20+KxWmWeCbjUXC27jSgRp9r489EqLJG6Whe1MsEbrIqve2fONzB0OylGatLD6etWnEi3NRgKiD2zWek9etW7wvFqGm3SIUSphDsJhhivsNbWUNsPa9uDBGAkXzb6G1A6MVnoPW6hgRLaSabO0Vobjj262dmmXJ0p/xiCmbaCby5nD1plgtjbhOkigcePGaxXqH+MlrTP3E/v8eHl5us0PryeoT/rJa0wfnn8g+vZjt98+2en1H/HNVisYMrdGfbPSrezgfTRJmuFK4UriWuJa4UrhSuCOuGOpLO3mG1LS3XJ4I64I64I64I64I64I64I64Y64Y64Y64Y6XAFf/8QAAv/aAAwDAQACAAMAAAAQ8w848888w08884wAAEUMWK8s884EUgUy83n48s84AgESKKU4c8s8oAUAC7yxl18sM4AQMiBKOMV888oAARaM8LN08sA4AAAicuqh88o8oAENTajas08swo8K/YVgs5uUQ8oQQoqgyVL88IMsEAEIWhEs40sAgggAi/BAc8cg8//EACsRAAEEAQMCBQMFAAAAAAAAAAEAAgMREgQhMRMwICIyQVEQYXEUQEJyof/aAAgBAgEBPwD9oN0R2pJ4ovW8Ap+tiYAcXOB+AodTDqL6b7I5HuFv2dROyCMvcfx9yo2TSyuke31IxktDS0KES6fUl2HkJG4UZD6IOydz49hyVqpmTNaWWcTumDJhLdWQa9KbJNjXB4tPJ6d/qxlS0esj6TsjuTS5APjrLZRsLOowj+RKpp+FxtgU4NvgWhHngwN5f7Kg0AA7AdiVjC1xxokVaGTTu1B4LLx/1HJ7vK2yVDEI2Mtvn5/BPZkIEUn9VHK4jFwCEsYoFpQlAcwMHJCIIJ7DGgkWpWX1WN+NkGYoVShYXSsr2KIuOzzZ8eX2Vm7CeAfMpYBKQQcSmaKXN2dBtJsTWABoRNMaFkvUiPE1wAp24QIvZP8AWfsUCz3JRNm/re3janG3E9sgIAfHY//EAC8RAAIBAwEHAgQHAQAAAAAAAAECAwAEERIFITAxMkFRInETICORFBUzQEJSYYH/2gAIAQMBAT8A/ZZXstZH9a9J5buHDazz/pxkjzyFJsu4YlS8akeTVxZXFqA0iek8mG8V24NjaPeXCRgenILHwKudEceiKEhVGMLQlYPqz3pBHeWcsBAyyHT7ipYZIZGjkXDLwFGplXyQPvVjZzbNLRyABjjNSEPdJjZutVPXqr4SG7Ehzp5474pNDzsPy1wmofUL6jv7762lsye7lQ266iq4c+QKZWQlWGCCQR86NodGHYg1NOJ4o31Ekgasmog3xFGohc760IZA4uAQTjBHb3p+ojOrecVBL+HhlmLMuhN3YVIxeSRyepifv85GatZ2jliy5xyrUBhiaO0olXBByRgACiwYB3fAFbRvpJpnVJPpj04H+cG1TXPEN3UKZIioAGDRiXpzTwqIXLb9KmjzPAPKrSVY5oWflqBoP/IHcaLtmrycJbS625jAHBIyCKU5HgirW+eD0P6oxy8ipNqW+nMRLNjkRjBqaZ53LOf+UOrglcnOabkKzkD2o5oDhMeXvQGOJJ00nSPn/8QAORAAAQMBAwgHBwMFAAAAAAAAAQACEQMQEiEiMUBBUWGRkgQTMDJCcbEgI1JigaHRFGOiJDNQU4L/2gAIAQEACD8C/wA45wAGsrr58gSv1H8Sh0jPtEIHRKBBrH+KrVXOPsUqzm/VdIIZepDXhLVTPd0F7sojJG0pxkuMn26s+9LQDoJODYA4WALBVHYIAprrAj325LtA3j07H5hoHxNaUUagQqC28E1wNm2p6DQP+Stye7FMrYq9KBhPrpjocta2ye32BOIwdN20oJ2sISTrQBUal1TYbgUNYnttoVNuVrW61yb7Hivj7rYO3zDEtPmjnFm1dc+8uuN/ai+Tb4RDj9NAcExsWUQIT61070K15VGRY/ugJg0HfgjY5ia2zWiMp+J0N4shBFNGJOdbtC+ME8LQbTqeNBf3WiSoiI/K1YtNsWt8TwnZmjFNMg5u3GoStVakyo30KP0804QRaLHjE91bWu4QjnuDt3ZnCCj/AHeh1C5vzUznTTLXCQmYVBrVRt021R5N/Nk5LLtLzLjj9kM0aBQGXT742tQPuK2VR+U62WVQIA1qh1rabnOE+WtNEn4jnsYJqvN2mN6aZo9GN+q74n6CcxVxzuh1XSIz03bVWAvDxDxDatZEcVEdXSpnmFkTCj+srC7TZ/qZ+VnecXnfom9vqv2aHpb1Y6yIva9F3t9V+zQH27Y9l87UDlkMvcvaCwrK5ipfzuUv53KX85Uu5isrmKyuYrHmKx5iqlO8NhJQpxO86lB4lQeJUHiVB4lQeJUHiVB4lQeJUfdR91ds/8QAKBABAAIABQMEAwEBAQAAAAAAAQARECExQVEgYXGBkcHwMKGx0UDx/9oACAEBAAE/If8AqVTOWy2Wy2D/AMeqafgV65konu1mS/zHn/GB7Hcw/cHAI6JnALV9BTAHSyPWtTfEzcHeP+9Tl7dChY2MntNzqHuPvcdbLZ+HR/Uv8ObEjhcrhoN+C31EeXrr00AZFcwQCMMum4aYDPG8WPNTLwZsLMlh45b2uI2hwJpA9Z7MDEVMRCUjYy0XcLbOoK6jjnL03U9kFginhHlrhgJFXhlYvGGpvDOgcdWL0P8AWSozkDaH7T9QFmXvK5SMqNwI3709IAiPtKey8A6TTB16HBjiHP8AYmYPAuD2PVBHLGdQL1U1d5aO+eJS8TVzzlZHDvYxG3Gh6bvq4HQYuvQ4dyZ9onEDdP4ylMrSZEE8woC+b07yibQiuquhzVPY+MEEuvNXmEui8k02C93UaYOvQ4d9EhN9mnEGdWomyTeRwR6CLdJSM6Z+k9/sTNIZlM4lDTfxOwudRpg69KRhWVKHbhBcaMHNnLEpTbWZXoGTG6R/VTXVqrpBW5TKLNIeObq5gVXUaYOvVU5N5hDA5Zc4ALsTN3i2QuEzoXwWzIBkycJBd5TNyqldJi6/gV20mZKFUmTAZESv4v5LTU82yrcuALWRHyV+CB0wq8vwbDUqPfYYTVXMpeSL/wDEq3ki1+iZJUuBDrDDV17TInNiEIIeal8z4lKCNWal1OZIfeHyxDq1xdepvYgsrcDhT/UJS+ezJmsBRK+cHJS1tQZMx0carEbVdXYlDB2jh6gxdcXKaMHCsXo3LHZJeCv0qa6mq4GksfukhaUAycpl1JluPXZUXY59YieZ4NWFsoZfRbi6xylIqyu+ApWwPMv7oPfRz+wqYCG4wMm0HLsxogeYWu8v7q7EW6eosgOJRG6uHSeBAroECXhYgMArHfNSBhlWFTaiv9qZHet9x8bYOUri7COH0cKDavmBr91bUqeu24t/Bqw7WzkfMoKqVKiRgzUw1xJKwqVDAGhCkYwLeTe2HiXyi0aWx2McpyPvSitGReRlZTO1QtGr2g8L7qW7+U1tHuesJqxdZfQYOsTqmTSWIzKP3vgw9O00YV1tDB1m/wCGqMS7j9i9GXWmWNYNjhdYLwWS5cuNgX86fxQqXlLgzfBZKSyWSyWS/kc4KALHWWpZOA/mfQPmfcPmfcfmfd/mdz7+8+7/AHn0/wCs7X2d5rVY2h/YjZACmZoN59S+Z96+Z9a+Z9S+Y/Uv7PqXzPrXzE/pfuZev3Tv/dNH5MIQAn//xAAoEAEAAgIBBQACAQQDAAAAAAABABEhMRAgQVFhcYGRsTBAofDB0fH/2gAIAQEAAT8Q/sLb/pUqHMEA94T909090S8sslnNnFksmJZ5lnniw6jbmkG+qwgn8UEg8rHSaGn9phAFizNMGv3OYTJrRRPSRILJvh4YoESmKqVUV07jp6RHgAwNlM191DqR2enwYOhIy7F/ujNsnNCZseETaRHTvcn5Ip02xQhnjydoaOEs0YKS0MyRWfWIoporVL63QynDJmwgJdkNKvpUzVxRC1BuVjl4QEbPp9MOI977EvNQvYwt+aONJUd5ZGQyd2JzpInkYDSJkSZiEy+4sGmDfQ6t5QocUEAcoiXVX8TZKL3gBhbSBQoOqgXjUErNMca4VUJIyt8EN1ImB0ZMvIq3nqsXmhf1JQ5CiOZSqTNXAq+qgvGEIHaC5B9j2X6IuvhkVkvVZ6Zhn/okGorOnVxv6NHkZsLbC1JFosVF6Gq417oj6nQyH7qNzxp7YG5BkMGUuU3fzUT6vFmQOsga/EYrLVvEFHQgYZON/Ro8E7r9OuU4r4ErTB2Evi0xVr7Rwl4MKAs7v6is7pKd02yniE32ezC4FkyeJUWBa3qNwFlAeyMmDA2Ca3+egdWrhW/h0aPCA7G/U3bSRm+yDaoo3LATcoKW13PsGJ5QYomKN5Z2IJVsKCZEhdqsES0GoFun0mEnllTq1cb+nwENji4zNskTnY7kMnPcnccwRX+EYOOXiEdksFFO9JlNg3Up8ZQotaYbeoM4GmaruYSXudhd6BAoOx1auN/UmUqKCqYahMuXTYirYxuNVYz829QksF1sfUVtLQwY1Oi0/EjtesWwnL9U8sqwlQaqiAOkC5hg439XiJlYZgIp5lqSvpTL+rH7KNl8iqEM93L+RlEqHwRFbDS7bgG8jyB2IFnX2Fs4Ar7gOt0wqypGSgp4Ecw+QAgrtYhSrQ2hXm6XMzhMoLlrE8ngf1O7qRIVDxk+tbSygbqPghriyBiv6AlP+S8lwklhTEiWCqsmuQkXxGkNLO7qLYMCjjf1MBEIZaOxM7KS+w6PwEzcB9NkGoYZXGsxELTzbAYMRLANxPioswGxnQFyxBmxQ2sOODmhCx6nG3nfy2jKZVFdhjje/jjUzz+xh/ahDWDDz/aiPEV9kloPuMU2rNz3CKVntZ5+Q4u/uHCDd9ooGxBLzsp56LO8LrPG+KixJSdwgoCoKNGCxBUuOf8AhTFOhshQbGYsp6jHAop7H4xIBSd4IiPAZlfkQ6GT/wAwAgUCpo8gD+/lATAauwFBEJqN9mAqSKoWuLV3zgpisLTRKPBPRAWWlnxaxhZuHOa33Pcc77RzljjEWtxT9dNX7ZaeCGlFqdKGKhgAPN730wf95p/awYgUQq6I56JZoJ3wLiljHRIQlYFSsQE7+FNsGsRKRgEkJtzV0y63L6tqnadyOvyb0Ywwje8l7PyRKssas1I2gXT2y+lwmm7/AC2GSvLeeA6RchGUgycb4Wa5ckFcbIdREu8lwArCfY2wPvhE1COGYcPY/wAblU1F9Ro5jt/IYgb6aOSK9xIxXQyeyA1KGUE2j1XLE0cDpgoZY5gYy1K1KcVKUl/UcLn0U2F2F1WT3Jf1LGLDTfE2RKHFNTmA0oOPrgFGKEsZWXiDHwJKp0kWvUmPuHE3AnkkgdpjJWW1RZQ4aYpRJSQKH0Jj4sm1wDKgKrn3TBW1+ZP5goP+39n+k/8AMSdmdLH6WEDC6AoJ/9k=) center 20%/cover no-repeat; border:4px solid var(--signal); }
+  .idcard h2 { font-size:1.6rem; margin-top:1rem; }
+  dl { margin-top:1rem; display:grid; grid-template-columns:auto 1fr; gap:.35rem 1rem; font-size:.95rem; }
+  dt { color:var(--signal); font-weight:700; }
+  dd { margin:0; word-break:break-word; }
+  section { padding:3rem 0; border-top:2px solid var(--ink); }
+  section > h2 { font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; margin-bottom:1.5rem; }
+  .skills { display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); }
+  .skills h3 { margin-bottom:.6rem; font-size:1.15rem; }
+  .chips { display:flex; flex-wrap:wrap; gap:.5rem; padding:0; list-style:none; }
+  .chips li { background:var(--mist); padding:.3rem .8rem; border-radius:999px; font-size:.95rem; }
+  .job { display:grid; grid-template-columns:11rem 1fr; gap:1rem 2rem; padding:1.25rem 0; border-bottom:1px solid var(--mist); }
+  .job:last-child { border-bottom:0; }
+  .when { color:var(--slate); font-size:.95rem; }
+  .job h3 { font-size:1.25rem; }
+  .where { color:var(--slate); margin-bottom:.5rem; }
+  .job ul { padding-left:1.2rem; }
+  footer { max-width:1100px; margin:0 auto; padding:2rem 6vw; color:var(--slate); font-size:.9rem; }
+  @media (max-width:760px) { .hero { grid-template-columns:1fr; } .job { grid-template-columns:1fr; gap:.25rem; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <header class="hero" id="about">
+    <div>
+      <h1>John Victor Queñano</h1>
+      <p class="lead">
+        Computer Engineering student at Holy Cross of Davao College. I build and troubleshoot circuits,
+        assemble and repair PCs, and work with Cisco networking. I did my OJT as an Assistant Technician
+        in networking at Jayoks Data Network Solutions, and I am now open to job opportunities where I can
+        apply my hardware and networking skills.
+      </p>
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/john-victor-que%C3%B1ano-469973452/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn alt" href="https://github.com/galing15" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+
+    <aside class="idcard" aria-label="Personal details">
+      <div class="photo" role="img" aria-label="Photo of John Victor Queñano"></div>
+      <h2>John Victor Queñano</h2>
+      <dl>
+        <dt>Course</dt><dd>BS Computer Engineering, 2022 to present</dd>
+        <dt>School</dt><dd>Holy Cross of Davao College</dd>
+        <dt>Location</dt><dd>Bunawan, Davao City, Philippines</dd>
+        <dt>Email</dt><dd><a href="mailto:johnvictor.quenano@hcdc.edu.ph">johnvictor.quenano@hcdc.edu.ph</a></dd>
+        <dt>Phone</dt><dd>0928-455-4683</dd>
+        <dt>Member</dt><dd>Institute of Computer Engineers of the Philippines (ICpEP)</dd>
+      </dl>
+    </aside>
+  </header>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <h3>Hardware and electronics</h3>
+        <ul class="chips">
+          <li>Circuit design</li><li>Breadboarding</li><li>PCB layout</li><li>Hardware troubleshooting</li><li>PC assembly and upgrading</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Software and networking</h3>
+        <ul class="chips">
+          <li>Cisco networking</li><li>Proteus</li><li>AutoCAD</li><li>Microsoft Office</li><li>Software installation</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Soft skills</h3>
+        <ul class="chips">
+          <li>Problem-solving</li><li>Teamwork</li><li>Communication</li><li>Time management</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>OJT and hands-on experience</h2>
+
+    <!-- Fill in the dates, hours, city and duties below -->
+    <article class="job">
+      <div class="when">[Month Year] to [Month Year]<br>[Number] hours</div>
+      <div>
+        <h3>Assistant Technician, Networking</h3>
+        <p class="where">Jayoks Data Network Solutions, [City]</p>
+        <ul>
+          <li>Performed maintenance of data cabinets.</li>
+          <li>Worked with networking tools such as a crimper, a splicer, and other equipment.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Academic project</div>
+      <div>
+        <h3>Arduino-Based Automated System</h3>
+        <p class="where">Holy Cross of Davao College</p>
+        <ul>
+          <li>Developed an Arduino project that connects sensors to automated responses.</li>
+          <li>Helped assemble, test, and troubleshoot the circuit.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Academic project</div>
+      <div>
+        <h3>Stereo Amplifier</h3>
+        <p class="where">Holy Cross of Davao College</p>
+        <ul>
+          <li>Built a stereo amplifier with speaker output for clear audio.</li>
+          <li>Helped with wiring, testing, and troubleshooting the components.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">Academic project</div>
+      <div>
+        <h3>Light and Darkness Sensing Circuit</h3>
+        <p class="where">Holy Cross of Davao College</p>
+        <ul>
+          <li>Designed and built an automatic light switch using a transistor and a photoresistor.</li>
+          <li>Applied transistor switching and basic circuit design principles.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div class="when">2022 to present</div>
+      <div>
+        <h3>Member, ICpEP</h3>
+        <p class="where">Institute of Computer Engineers of the Philippines</p>
+        <ul>
+          <li>Joined seminars, workshops, and technical activities, including a PCB workshop and the ICpEP Regional Seminar.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I am open to job opportunities. Email me at
+      <a href="mailto:johnvictor.quenano@hcdc.edu.ph">johnvictor.quenano@hcdc.edu.ph</a>, or find me here:</p>
+    <div class="actions">
+      <a class="btn" href="https://www.linkedin.com/in/john-victor-que%C3%B1ano-469973452/" target="_blank" rel="noopener">LinkedIn profile</a>
+      <a class="btn alt" href="https://github.com/galing15" target="_blank" rel="noopener">GitHub profile</a>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 John Victor Queñano</footer>
+
+</body>
+</html>
